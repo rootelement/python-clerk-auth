@@ -24,7 +24,7 @@ class ClerkAuth:
         self.client_id = os.getenv("CLERK_CLIENT_ID", "your-clerk-client-id")
         self.client_secret = os.getenv("CLERK_CLIENT_SECRET", "your-clerk-client-secret")
         self.clerk_domain = os.getenv("CLERK_DOMAIN", "your-clerk-domain")
-        self.redirect_uri = "http://localhost:8501"
+        self.redirect_uri = os.getenv("REDIRECT_URI", "http://localhost:8501")
         
         # OIDC endpoints
         self.authorization_url = f"https://{self.clerk_domain}/oauth/authorize"
