@@ -74,10 +74,21 @@ This implementation uses the standard OAuth2/OIDC flow:
 
 ```
 streamlit-test/
-├── app.py              # Main Streamlit application with OIDC flow
+├── app.py              # Main Streamlit application (clean entry point)
+├── auth.py             # ClerkAuth class - handles all authentication logic
+├── ui_components.py    # Reusable UI components for the app
 ├── pyproject.toml      # Project dependencies and configuration
+├── .env                # Environment variables (create from .env.example)
+├── .env.example        # Example environment variables
 └── README.md           # This file
 ```
+
+## Code Architecture
+
+- **`app.py`** - Clean main entry point with minimal logic
+- **`auth.py`** - `ClerkAuth` class encapsulates all authentication functionality
+- **`ui_components.py`** - Reusable UI functions for different app sections
+- **Separation of Concerns** - Authentication, UI, and main app logic are separated
 
 ## Development
 
